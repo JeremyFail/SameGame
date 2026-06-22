@@ -22,3 +22,10 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Maven
+dependency-reduced-pom.xml
+target/
+
+# Licensed background music (not redistributable; add locally as background1.mp3, background2.mp3, ...)
+src/main/resources/sounds/background*.mp3
