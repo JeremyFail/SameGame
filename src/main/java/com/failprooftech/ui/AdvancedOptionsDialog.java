@@ -353,7 +353,7 @@ public final class AdvancedOptionsDialog extends JDialog
 
         sgbc.gridx = 0;
         sgbc.gridy = 1;
-        sizeSection.add(new JLabel(Messages.get("advanced.label.length")), sgbc);
+        sizeSection.add(new JLabel(Messages.get("advanced.label.width")), sgbc);
         sgbc.gridx = 1;
         widthField = new JTextField(String.valueOf(workingCopy.boardWidth()), 6);
         sizeSection.add(widthField, sgbc);
